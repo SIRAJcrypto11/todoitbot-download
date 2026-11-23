@@ -30,7 +30,7 @@ Get-FileHash .\TodoitBot-Setup.exe -Algorithm SHA256
 Hasilnya harus sama dengan:
 
 ```
-370e3517dcb1a6e5c66ab3097c9da4d2f7f1d47eef4d42e9d3b4a0a905cce478
+96892a41374680063f0cf3b4d5273954677676f95c7c772144ac375fda83feac
 ```
 
 ## Lisensi
