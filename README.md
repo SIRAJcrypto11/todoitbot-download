@@ -4,7 +4,7 @@ TodoitBot adalah aplikasi chat untuk menjalankan tim bot AI di komputer sendiri.
 
 ## Download
 
-[Download TodoitBot-Setup.exe](https://github.com/SIRAJcrypto11/todoitbot-download/releases/latest/download/TodoitBot-Setup.exe) (Windows 10/11 64-bit, sekitar 259 MB)
+[Download TodoitBot-Setup.exe](https://github.com/SIRAJcrypto11/todoitbot-download/releases/latest/download/TodoitBot-Setup.exe) (Windows 10/11 64-bit, sekitar 258 MB)
 
 ## Cara pasang
 
@@ -30,7 +30,7 @@ Get-FileHash .\TodoitBot-Setup.exe -Algorithm SHA256
 Hasilnya harus sama dengan:
 
 ```
-96892a41374680063f0cf3b4d5273954677676f95c7c772144ac375fda83feac
+b139e9899fef5e113c27a1a36598865f9835bb8491c91fe443b1dac1d7908df3
 ```
 
 ## Lisensi
