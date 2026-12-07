@@ -4,7 +4,7 @@ TodoitBot adalah aplikasi chat untuk menjalankan tim bot AI di komputer sendiri.
 
 ## Download
 
-[Download TodoitBot-Setup.exe](https://github.com/SIRAJcrypto11/todoitbot-download/releases/latest/download/TodoitBot-Setup.exe) (Windows 10/11 64-bit, sekitar 258 MB)
+[Download TodoitBot-Setup.exe](https://github.com/SIRAJcrypto11/todoitbot-download/releases/latest/download/TodoitBot-Setup.exe) (Windows 10/11 64-bit, sekitar 259 MB)
 
 ## Cara pasang
 
@@ -17,7 +17,7 @@ TodoitBot adalah aplikasi chat untuk menjalankan tim bot AI di komputer sendiri.
 
 1. Ikuti layar sambutan TodoitBot.
 2. Pilih Connect an AI, pilih penyedia AI, lalu masuk dengan akunnya atau pakai kunci API milikmu sendiri, sesuai pilihan yang muncul di layar.
-3. Tidak ada kunci API bawaan di aplikasi ini. Kunci kamu hanya disimpan di komputer kamu.
+3. Kamu bisa pakai SNISHOP AI dari saldo SNISHOP tanpa API key, atau pakai kunci API milikmu sendiri. Kunci milikmu hanya disimpan di komputer kamu.
 
 ## Cek keaslian file (opsional)
 
@@ -30,7 +30,7 @@ Get-FileHash .\TodoitBot-Setup.exe -Algorithm SHA256
 Hasilnya harus sama dengan:
 
 ```
-b139e9899fef5e113c27a1a36598865f9835bb8491c91fe443b1dac1d7908df3
+d9952538e39b0c9c84b11fc6a7d34f523b1f80e52eda178f5f82306900d29671
 ```
 
 ## Lisensi
